@@ -1,0 +1,137 @@
+* {
+    margin: 0px;
+    background-size:cover;  
+     background-position:center;
+}
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  background:url("b1.jpg") no-repeat;
+  background-size:cover;
+  background-position:center;
+}
+
+
+header {
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    position: relative;
+    background-attachment: fixed;
+  }
+  #nav {
+    width: 90%;
+    color: black;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-family: "Neuton", serif;
+    line-height: 50px;
+  }  
+  #nav .header-list {
+    flex: 1;
+    text-align: right;
+  }
+  .header-list ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 15px;
+    position: relative;
+  }
+   .header-list ul li a {
+    color: black;
+    font-size: 24px;
+    text-decoration: none;
+    font-family: "Fredoka One", cursive;
+  }
+  .header-list ul li::after {
+    content: "";
+    height: 2px;
+    background: #cd5c5c;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+    width: 0%;
+  }
+  .header-list ul li:hover::after {
+    width: 100%;
+  }
+
+  .text-box {
+    width: 80%;
+    color: black;
+    position: absolute;
+    top: 300px;
+    left: 21%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-family: "Verdana", sans-serif;
+  }
+ 
+  .text-box h1 {
+    font-size: 70px;
+    font-family: "Algerian", serif;
+    letter-spacing: 8px;
+  }
+  .text-box h3 {
+    font-size: 20px;
+    font-family: "Georgia",serif;
+    letter-spacing: 5px;
+    color:black;
+  }
+ 
+ 
+  .text-box p {
+    margin: 30px 0 40px;
+    font-size: 20px;
+    color: black;
+    line-height:1;
+
+  }
+ 
+  .hero-btn {
+    border-radius: 5px;
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px 20px 5px;
+    padding: 12px 30px;
+    font-size: 35px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+    width: 40vh;
+    letter-spacing: 3px;
+    height: 8vh;
+    font-family: "Patrick Hand SC", cursive;
+  }
+ 
+  .hero-btn:hover {
+    border: 1px solid #ec94d2;
+    background: #ec94d2;
+    transition: 1s;
+    font-weight: 300;
+  }
+ 
+
+.image-frame {
+    position: absolute;
+    top: 450%;
+    right:0px; /* Adjust as needed */
+    transform: translateY(-50%);
+    padding: 0px;
+    align-items:right;
+}
+
+.image {
+    width: 600px; /* Adjust as needed */
+    height: 600px; /* Adjust as needed */
+   display:block;
+   align-items:right;
+}
